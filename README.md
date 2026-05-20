@@ -1,5 +1,5 @@
 # Hi, I'm Ömer Zafer Akça
-### Data Scientist & AI Engineer from Turkey
+### AI & Software Engineer from Turkey
 
 ## Key Projects
 - **AI-Powered Ergonomic Holter Device (TÜBİTAK 1507)**  
@@ -10,14 +10,12 @@
 
 ## Connect with Me
 - [LinkedIn](https://linkedin.com/in/omerzaferakca)  
-- [GitHub](https://github.com/omerzaferakca)  
-- [Kaggle](https://kaggle.com/merzaferaka)  
 - Email: omerzaferakca@gmail.com
 
 ## Skills & Tools
 - **Programming & Scripting:** Python, SQL, JavaScript  
-- **AI & ML:** Deep Learning, Scikit-learn, PyTorch, TensorFlow, LLMs (OpenAI, LangChain)  
+- **AI & ML:** Deep Learning, Scikit-learn, PyTorch, TensorFlow, LLMs
 - **Data & Visualization:** Pandas, NumPy, Matplotlib, Seaborn, Tableau, Power BI  
-- **Web & Backend:** FastAPI, Flask, ReactJS, Firebase  
-- **DevOps & Cloud:** Docker, Git, GitHub Actions (CI/CD), Linux, AWS  
+- **Web & Backend:** FastAPI, Flask, ReactJS, Firebase, NextJS 
+- **DevOps & Cloud:** Docker, Git, GitHub Actions (CI/CD)
 - **Languages:** Turkish (Native), English (Advanced)
