@@ -10,7 +10,7 @@
 
 ## Connect with Me
 - [LinkedIn](https://linkedin.com/in/omerzaferakca)  
-- Email: omerzaferakca@gmail.com
+- [Mail](omerzaferakca@gmail.com)
 
 ## Skills & Tools
 - **Programming & Scripting:** Python, SQL, JavaScript  
