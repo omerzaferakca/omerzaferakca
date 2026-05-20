@@ -1,5 +1,5 @@
 # Hi, I'm Ömer Zafer Akça
-### AI & Software Engineer from Turkey
+### AI & Software Engineer
 
 ## Key Projects
 - **AI-Powered Ergonomic Holter Device (TÜBİTAK 1507)**  
